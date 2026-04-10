@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evergreen Academy | Excellence in Education</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="main-header">
+        <nav class="navbar">
+            <div class="container">
+                <a href="#" class="logo">
+                    <span class="logo-icon">E</span>
+                    Evergreen Academy
+                </a>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li class="has-dropdown">
+                        <a href="#courses">Courses</a>
+                        <ul class="dropdown">
+                            <li><a href="#courses">Science & Technology</a></li>
+                            <li><a href="#courses">Commerce & Economics</a></li>
+                            <li><a href="#courses">Arts & Humanities</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#faculty">Faculty</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="menu-toggle" id="mobile-menu">
+                    <label for="menu-icon" class="menu-icon">
+                      <input id="menu-icon" type="checkbox" />
+                      <span></span>
+                      <span></span>
+                      <span></span>
+                    </label>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home Section with Slider -->
+        <section id="home" class="hero">
+            <div class="slider-container">
+                <div class="slider">
+                    <div class="slide active">
+                        <img src="https://images.pexels.com/photos/30945258/pexels-photo-30945258.jpeg" alt="Evergreen Academy Campus">
+                        <div class="slide-content">
+                            <h1>Welcome to Evergreen Academy</h1>
+                            <p>Empowering the leaders of tomorrow through holistic education and innovation.</p>
+                            <a href="#about" class="btn btn-primary">Discover More</a>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=2132&auto=format&fit=crop" alt="Modern Classrooms">
+                        <div class="slide-content">
+                            <h1>Excellence in Every Classroom</h1>
+                            <p>State-of-the-art facilities designed to foster creativity and critical thinking.</p>
+                            <a href="#courses" class="btn btn-primary">Our Courses</a>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?q=80&w=2070&auto=format&fit=crop" alt="Students Activities">
+                        <div class="slide-content">
+                            <h1>Beyond the Books</h1>
+                            <p>A vibrant community with over 50+ extracurricular activities and sports.</p>
+                            <a href="#gallery" class="btn btn-primary">View Gallery</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-controls">
+                    <button id="prev-btn"><span>&#10094;</span></button>
+                    <button id="next-btn"><span>&#10095;</span></button>
+                </div>
+                <div class="slider-dots"></div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>About Us</h2>
+                    <p>Building a foundation for a brighter future since 1995.</p>
+                </div>
+                <div class="about-content">
+                    <div class="about-text reveal">
+                        <h3>Our History</h3>
+                        <p>Founded on the principles of academic excellence and character building, Evergreen Academy has grown from a small community school into one of the region's premier educational institutions. For over 25 years, we have been dedicated to nurturing the unique potential of every student.</p>
+                        
+                        <div class="mission-vision">
+                            <div class="mv-card">
+                                <span class="mv-icon">🎯</span>
+                                <h4>Our Mission</h4>
+                                <p>To provide a safe and stimulating environment where students can explore their passions and develop the skills needed to thrive in a global society.</p>
+                            </div>
+                            <div class="mv-card">
+                                <span class="mv-icon">👁️</span>
+                                <h4>Our Vision</h4>
+                                <p>To be a world-class center of learning that inspires lifelong curiosity, ethical leadership, and social responsibility.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image reveal">
+                        <img src="https://images.pexels.com/photos/30562665/pexels-photo-30562665.jpeg" alt="Graduation Ceremony">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Courses Section -->
+        <section id="courses" class="courses-section section-padding bg-light">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Our Academic Streams</h2>
+                    <p>Diverse programs tailored to meet the aspirations of every student.</p>
+                </div>
+                <div class="courses-grid">
+                    <div class="course-card reveal">
+                        <div class="course-icon">🧪</div>
+                        <h3>Science & Technology</h3>
+                        <p>Advanced physics, chemistry, biology, and computer science programs with modern lab facilities.</p>
+                        <ul class="course-features">
+                            <li>Robotics Club</li>
+                            <li>Advanced Calculus</li>
+                            <li>Biotech Lab</li>
+                        </ul>
+                    </div>
+                    <div class="course-card reveal">
+                        <div class="course-icon">📈</div>
+                        <h3>Commerce & Economics</h3>
+                        <p>Focusing on accounting, business studies, and economics to prepare future entrepreneurs.</p>
+                        <ul class="course-features">
+                            <li>Business Simulation</li>
+                            <li>Financial Literacy</li>
+                            <li>Marketing Workshops</li>
+                        </ul>
+                    </div>
+                    <div class="course-card reveal">
+                        <div class="course-icon">🎨</div>
+                        <h3>Arts & Humanities</h3>
+                        <p>Exploring history, literature, fine arts, and social sciences to foster creative expression.</p>
+                        <ul class="course-features">
+                            <li>Drama Society</li>
+                            <li>Creative Writing</li>
+                            <li>Art Studio</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Faculty Section -->
+        <section id="faculty" class="faculty-section section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Meet Our Educators</h2>
+                    <p>Dedicated professionals committed to student success.</p>
+                </div>
+                <div class="faculty-grid">
+                    <div class="faculty-card reveal">
+                        <div class="faculty-img">
+                            <img src="https://images.pexels.com/photos/36739632/pexels-photo-36739632.jpeg" alt="Dr. Sarah Johnson">
+                        </div>
+                        <div class="faculty-info">
+                            <h3>Dr. Sarah Johnson</h3>
+                            <span class="designation">Principal</span>
+                            <p>PhD in Educational Leadership with 20 years of experience in academic administration.</p>
+                        </div>
+                    </div>
+                    <div class="faculty-card reveal">
+                        <div class="faculty-img">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=2070&auto=format&fit=crop" alt="Mr. David Chen">
+                        </div>
+                        <div class="faculty-info">
+                            <h3>Mr. David Chen</h3>
+                            <span class="designation">Head of Science</span>
+                            <p>An enthusiast for physics and astronomy, David leads our STEM initiatives with passion.</p>
+                        </div>
+                    </div>
+                    <div class="faculty-card reveal">
+                        <div class="faculty-img">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=2070&auto=format&fit=crop" alt="Ms. Emily Rodriguez">
+                        </div>
+                        <div class="faculty-info">
+                            <h3>Ms. Emily Rodriguez</h3>
+                            <span class="designation">Arts Coordinator</span>
+                            <p>A professional artist who believes in the power of creative expression in education.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="gallery-section section-padding bg-light">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Life at Evergreen</h2>
+                    <p>Capturing the vibrant moments of our school community.</p>
+                </div>
+                <div class="gallery-grid">
+                    <div class="gallery-item reveal">
+                        <img src="https://images.pexels.com/photos/33745692/pexels-photo-33745692.jpeg" alt="Library Study">
+                        <div class="gallery-overlay"><span>Library Study</span></div>
+                    </div>
+                    <div class="gallery-item reveal">
+                        <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?q=80&w=2070&auto=format&fit=crop" alt="Sports Day">
+                        <div class="gallery-overlay"><span>Sports Day</span></div>
+                    </div>
+                    <div class="gallery-item reveal">
+                        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=2022&auto=format&fit=crop" alt="Interactive Class">
+                        <div class="gallery-overlay"><span>Interactive Class</span></div>
+                    </div>
+                    <div class="gallery-item reveal">
+                        <img src="https://images.unsplash.com/photo-1564910443496-5fd2d76b47fa?q=80&w=2070&auto=format&fit=crop" alt="Art Workshop">
+                        <div class="gallery-overlay"><span>Art Workshop</span></div>
+                    </div>
+                    <div class="gallery-item reveal">
+                        <img src="https://images.unsplash.com/photo-1530099486328-e021101a494a?q=80&w=2147&auto=format&fit=crop" alt="Science Exhibition">
+                        <div class="gallery-overlay"><span>Science Exhibition</span></div>
+                    </div>
+                    <div class="gallery-item reveal">
+                        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?q=80&w=2070&auto=format&fit=crop" alt="School Assembly">
+                        <div class="gallery-overlay"><span>School Assembly</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Get In Touch</h2>
+                    <p>Have questions? Reach out to us, and we'll be happy to help.</p>
+                </div>
+                <div class="contact-container">
+                    <div class="contact-info reveal">
+                        <div class="info-item">
+                            <span class="info-icon">📍</span>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Hisar, Haryana</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-icon">📞</span>
+                            <div>
+                                <h4>Call Us</h4>
+                                <p><a href="tel:+919996947080">+919996947080</a></p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-icon">📧</span>
+                            <div>
+                                <h4>Email Us</h4>
+                                <p><a href="mailto:sahil@ggmousepro.com">sahil@ggmousepro.com</a></p>
+                            </div>
+                        </div>
+                        <div class="social-links">
+                            <a href="#" aria-label="Facebook">FB</a>
+                            <a href="#" aria-label="Twitter">TW</a>
+                            <a href="#" aria-label="Instagram">IG</a>
+                            <a href="#" aria-label="LinkedIn">LN</a>
+                        </div>
+                    </div>
+                    <div class="contact-form-container reveal">
+                        <form id="contact-form">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                                <span class="error-msg">Name is required</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                                <span class="error-msg">Valid email is required</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Your Message</label>
+                                <textarea id="message" name="message" rows="5" placeholder="How can we help you?" required></textarea>
+                                <span class="error-msg">Message cannot be empty</span>
+                            </div>
+                            <button type="submit" class="btn btn-primary" id="submit-btn">Send Message</button>
+                            <div id="form-success" class="form-feedback success">Message sent successfully!</div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="#" class="logo">Evergreen Academy</a>
+                    <p>Dedicated to excellence in education since 1995. Shaping futures, inspiring minds.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#courses">Courses</a></li>
+                        <li><a href="#faculty">Faculty</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Admissions</a></li>
+                        <li><a href="#">Career</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to stay updated with school news.</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email">
+                        <button>Go</button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Evergreen Academy. All Rights Reserved. Designed for College Project. <span class="footer-credit">Made by <a href="https://instagram.com/brokedplayer" target="_blank" rel="noopener noreferrer">brokedplayer</a></span>.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
